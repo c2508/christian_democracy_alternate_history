@@ -4,6 +4,7 @@ subtitle: A new agreement on reparations
 tags: event
 on-arrival: young_plan_seen = 1
 max-visits: 1
+view-if: spd_relation > 200
 
 = Young Plan
 
