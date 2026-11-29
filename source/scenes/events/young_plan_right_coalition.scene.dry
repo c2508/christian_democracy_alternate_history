@@ -3,6 +3,7 @@ new-page: true
 subtitle: The <span style="color: #3E88B3;">**Bürgerblock**</span> coalition has collapsed...
 tags: event
 priority: 100
+view-if: spd_relation > 200
 on-arrival: young_plan_seen = 1
 max-visits: 1
 
