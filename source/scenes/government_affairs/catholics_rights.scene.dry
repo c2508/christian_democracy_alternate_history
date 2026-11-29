@@ -7,10 +7,13 @@ on-arrival: womens_rights_timer += 10; month_actions += 1
 card-image: img/portraits/KaasLudwig.jpg
 frequency: 50
 max-visits: 6
+go-to: catholic_rights_menu
 
 = Catholic Rights
 
 Despite the <span style="color: #000000;">We</span><span style="color: #DD0000;">im</span><span style="color: #FFCC00;">ar</span> Constitution guaranteeing freedom of religion, many in our party cannot forget the Kulturkampf of the 1870s. As such, we must guarantee the safety of Catholics through constitutional means during our time in government.
+
+@catholic_rights_menu
 
 - @equal: Enforce equality of opportunity for Germans of all religions.
 - @pconcordat: Negotiate with Nuncio Pacelli regarding the Prussian Concordat.
