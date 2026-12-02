@@ -1,0 +1,46 @@
+title: The Bruning Cabinet is formed. 
+subtitle: Heinrich Bruning shall be the next chancellor
+frequency: 1000
+new-page: true
+tags: event
+max-visits: 1
+on-arrival: chancellor = "Brüning"; chancellor_party = "Z";
+
+= Formation of the Bruning Cabinet
+
+Following last year's controversial civil service reforms—strongly opposed by Stegerwald and the trade union leadership—the reignition of class conflict has proven to be detrimental to internal party unity. In response, the national leadership has scrambled to find a unifying policy agreeable to the divergent wings of the party: a comprehensive Reich School Law. Such a measure would have united the party through shared religious concerns and Kulterpolitik, while also having a greater chance of passing given the <span style="color: #3E88B3;">**DNVP**</span>’s presence in government.
+
+Under Article 174 of the <span style="color: #000000;">We</span><span style="color: #DD0000;">im</span><span style="color: #FFCC00;">ar</span> Constitution, Germany's education system has remained under control of the Länder, preserving the pre-war arrangement. While this served as a needed compromise among the <span style="color: #000000;">We</span><span style="color: #DD0000;">im</span><span style="color: #FFCC00;">ar</span> coalition partners, it has also led to a noticeable lack of denominational schools in Catholic-majority states such as Baden and Hesse. 
+
+With the aid of Walter von Keudell of the <span style="color: #3E88B3;">**DNVP**</span>, we have drafted a school law enshrining the primacy of interdenominational schools throughout Germany. However, the anti-clerical <span style="color: #C0A054;">**DVP**</span> has voiced strong opposition, even threatening to bring down the coalition if the legislation proceeds.
+
+- @members: The composition of the cabinet is as follows...
+
+@members
+subtitle: The composition of the cabinet is as follows...
+
+Current cabinet:
+
+Chancellor: <span style="color: #000000;">Heinrich Bruning</span> (<span style="color: #000000;">**[+ z_party_name +]**</span>)
+
+Labour: <span style="color: #000000;">Adam Stegerwald</span> (<span style="color: #000000;">**[+ z_party_name +]**</span>)
+
+Interior: <span style="color: #000000;">Joseph Wirth</span> (<span style="color: #000000;">**[+ z_party_name +]**</span>)
+
+Finance: <span style="color: #C0A054;">Paul Moldenhauer</span> (<span style="color: #C0A054;">**DVP**</span>)
+
+Economic Affairs: <span style="color: #D3C24D;">Hermann Dietrich</span> (<span style="color: #D3C24D;">**[+ ddp_name +]**</span>)
+
+Justice: <span style="color: #B8996F;">Johann Viktor Bredt</span> (<span style="color: #B8996F;">**WP**</span>)
+
+Foreign Affairs: <span style="color: #C0A054;">Julius Curtius</span> (<span style="color: #C0A054;">**DVP**</span>)
+  
+Reichswehr: <span style="color: #808080;">Wilhelm Groener</span> (<span style="color: #808080;">**I**</span>)
+
+Agriculture: <span style="color: #808080;">Martin Schiele</span> (<span style="color: #808080;">**I**</span>)
+
+Transport: <span style="color: #000000;">Theodor von Guérard</span> (<span style="color: #000000;">**[+ z_party_name +]**</span>)
+  
+Postal Affairs: <span style="color: #69A2BE;">Georg Schätzel</span> (<span style="color: #69A2BE;">**BVP**</span>)
+  
+Occupied Territories: <span style="color: #3f7bc1;">Gottfried Treviranus</span> (<span style="color: #3f7bc1;">**KVP**</span>)
