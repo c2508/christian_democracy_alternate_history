@@ -1,0 +1,16 @@
+title: The July Secession
+subtitle: The remaining moderates depart from the <span style="color: #3E88B3;">**DNVP**</span>
+frequency: 1000
+new-page: true
+tags: event
+view-if: year == 1930 and month == 7 and rubicon_crossed = 1 and agrarian_split = 0 and dnvp_leader = "Hugenberg" 
+max-visits: 1
+on-arrival: rural_cnblp += 3; rural_dnvp -= 3; new_middle_kvp += 1; new_middle_dnvp -= 1; old_middle_kvp += 1; old_middle_dnvp -= 1; agrarian_split += 1; 
+
+= The July Secession
+
+With the promulgation of Bruning’s tax package through Article 48, Hugenberg has signalled his intention to join the <span style="color: #c00000;">**SPD’s**</span> motion to repeal this unpopular bill, which will likely result in the fall of the Bruning Cabinet. Despite pleas from Schiele and Westarp, Hugenberg has ruled out negotiations of any sort with Bruning until the decree has been rescinded. Wary of any ulterior motives, Schiele and Westarp’s attempts to overrule the party leader have failed. 
+Thus, in a session of the Reichstag, Schiele issues a harsh rebuke of Hugenberg's "<i>Katastrophenpolitik</i>" strategy, stating that it is much more important for the <span style="color: #3E88B3;">**DNVP**</span> to secure an economic recovery for farmers through the toleration of Bruning’s minority government. Consequently, he has publicly broken with Hugenberg’s <span style="color: #3E88B3;">**DNVP**</span>, officially leaving for the <span style="color: #006400;">**CNBLP**</span> with his associates within the <span style="color: #385A38;">agrarian</span> wing. This affair has also proven to be the final straw for moderates such as Westarp and Wallraf, who have been waiting for an appropriate pretext to depart ever since the Kassel Party Congress, having lost hope of being able to eventually retake the party from Hugenberg. They, too, leave the party to join the previous group of dissidents in the <span style="color: #455B95;">**KVP**</span>. 
+
+
+
