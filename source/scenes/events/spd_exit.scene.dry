@@ -20,8 +20,8 @@ Originally, the <span style="color: #c00000;">**SPD's**</span> presence in gover
 -@expelled
 
 @expelled
-title: The <span style="color: #c00000;">**SPD**</span> shall leave the coalition. 
-on-departure:  chancellor = "Brüning"; chancellor_party = "Z";
+title: The <span style="color: #c00000;">**SPD**</span> leaves the coalition. 
+go-to: formation_of_bruning1
 
 With the <span style="color: #c00000;">**SPD's**</span> exit, the current government no longer holds a majority in the Reichstag and Chancellor [+ chancellor +] has submitted his resignation. With this, it remains to be seen if a new government will be able to form without the participation of the <span style="color: #c00000;">**SPD**</span>. 
 
