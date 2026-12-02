@@ -12,14 +12,14 @@ on-departure: chancellor = "Bruning"; chancellor_party = "Z";
 
 <hr>
 
-With the <span style="color: #c00000;">**SPD's**</span> exit, the current government no longer holds a majority in the Reichstag and Chancellor [+ chancellor +] has submitted his resignation. Due to Bruning's Christian Conservative ideals and commitment to fiscal orthodoxy, he has emerged as a potential successor, along with former Chancellor Hans Luther and chairman of the <span style="color: #C0A054;">**DVP**</span> Ernst Scholz. Due to Schleicher’s influence over <span style="color: #808080;">Hindenburg</span>, Bruning’s deep respect for the <span style="color: #808080;">Reichswehr</span>has made him the frontrunner, with the President entrusting him with the mandate to assemble a cabinet. Now, his political survival will depend on the inevitable vote of no confidence next month.
+Due to Bruning's Christian Conservative ideals and commitment to fiscal orthodoxy, he has emerged as a potential successor, along with former Chancellor Hans Luther and chairman of the <span style="color: #C0A054;">**DVP**</span> Ernst Scholz. Due to Schleicher’s influence over <span style="color: #808080;">Hindenburg</span>, Bruning’s deep respect for the <span style="color: #808080;">**Reichswehr**</span> has made him the frontrunner, with the President entrusting him with the mandate to assemble a cabinet. 
 
 - @members: The composition of the cabinet is as follows...
 
 @members
 subtitle: The composition of the cabinet is as follows...
 
-Current cabinet:
+<span style="color: #000000;">Bruning</span> cabinet:
 
 Chancellor: <span style="color: #000000;">Heinrich Bruning</span> (<span style="color: #000000;">**[+ z_party_name +]**</span>)
 
