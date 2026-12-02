@@ -17,6 +17,9 @@ Q.rural_dnvp -= 1;
 Q.rural_others -= 1;
 Q.catholics_kvp = 0;
 Q.unemployed_kvp = 0;
+Q.catholics_dnvp -= 1;
+Q.catholics_z += 1;
+Q.right_strength += 3;
 
 Q.kvp_r = 0;
 Q.old_kvp_r = 0;
