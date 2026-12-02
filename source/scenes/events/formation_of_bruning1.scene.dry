@@ -4,15 +4,15 @@ frequency: 1000
 new-page: true
 tags: event
 max-visits: 1
-on-arrival: chancellor = "Brüning"; chancellor_party = "Z";
+on-departure: chancellor = "Bruning"; chancellor_party = "Z";
 
 = Formation of the Bruning Cabinet
 
-Following last year's controversial civil service reforms—strongly opposed by Stegerwald and the trade union leadership—the reignition of class conflict has proven to be detrimental to internal party unity. In response, the national leadership has scrambled to find a unifying policy agreeable to the divergent wings of the party: a comprehensive Reich School Law. Such a measure would have united the party through shared religious concerns and Kulterpolitik, while also having a greater chance of passing given the <span style="color: #3E88B3;">**DNVP**</span>’s presence in government.
+<img src="img/bruningcabinet.jpg" style="display:block; width:100%; max-width:500px; height:auto; margin:0 auto 1em auto; object-fit:cover; object-position:top;">
 
-Under Article 174 of the <span style="color: #000000;">We</span><span style="color: #DD0000;">im</span><span style="color: #FFCC00;">ar</span> Constitution, Germany's education system has remained under control of the Länder, preserving the pre-war arrangement. While this served as a needed compromise among the <span style="color: #000000;">We</span><span style="color: #DD0000;">im</span><span style="color: #FFCC00;">ar</span> coalition partners, it has also led to a noticeable lack of denominational schools in Catholic-majority states such as Baden and Hesse. 
+<hr>
 
-With the aid of Walter von Keudell of the <span style="color: #3E88B3;">**DNVP**</span>, we have drafted a school law enshrining the primacy of interdenominational schools throughout Germany. However, the anti-clerical <span style="color: #C0A054;">**DVP**</span> has voiced strong opposition, even threatening to bring down the coalition if the legislation proceeds.
+With the <span style="color: #c00000;">**SPD's**</span> exit, the current government no longer holds a majority in the Reichstag and Chancellor [+ chancellor +] has submitted his resignation. Due to Bruning's Christian Conservative ideals and commitment to fiscal orthodoxy, he has emerged as a potential successor, along with former Chancellor Hans Luther and chairman of the <span style="color: #C0A054;">**DVP**</span> Ernst Scholz. Due to Schleicher’s influence over <span style="color: #808080;">Hindenburg</span>, Bruning’s deep respect for the <span style="color: #808080;">Reichswehr</span>has made him the frontrunner, with the President entrusting him with the mandate to assemble a cabinet. Now, his political survival will depend on the inevitable vote of no confidence next month.
 
 - @members: The composition of the cabinet is as follows...
 
@@ -44,3 +44,5 @@ Transport: <span style="color: #000000;">Theodor von Guérard</span> (<span styl
 Postal Affairs: <span style="color: #69A2BE;">Georg Schätzel</span> (<span style="color: #69A2BE;">**BVP**</span>)
   
 Occupied Territories: <span style="color: #3f7bc1;">Gottfried Treviranus</span> (<span style="color: #3f7bc1;">**KVP**</span>)
+
+Nevertheless, Bruning’s political latitude has been greatly constrained by <span style="color: #808080;">Hindenburg’s</span> demands, especially in the composition of his cabinet, with the appointment of Georg Schätzel of the <span style="color: #69A2BE;">**BVP**</span>, Treviranus and Schiele to cabinet positions. President <span style="color: #808080;">Hindenburg</span>, an Eastern Junker at heart, had pushed extensively for the addition of Martin Schiele as Agriculture Minister in the Bruning government, in part due to mounting pressure from his East Elbian friends to solve the agricultural crisis. Armed with <span style="color: #808080;">Hindenburg’s</span> authority, Schiele has already started preparations for a farm bill to be proposed in April. Consequently, his plans for debt relief, tariffs and lower taxes threaten to complicate Bruning’s goal of deflation through austerity, which might undermine Bruning’s response to the mounting budgetary crisis
