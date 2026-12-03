@@ -125,7 +125,7 @@ view-if: young_plan_signatures >= 10
 choose-if: young_plan_signatures >= 10 and (not rpm_strength = 2 or not green_front = 0 or not green_front_leader = "Hepp") 
 unavailable-subtitle: The situation in the countryside is too dire for the <span style="color: #385A38;">agrarians</span> to continue their 'wait and see' approach. 
 on-arrival: historical_split += 1; special_interests += 6; new_middle_dnvp -= 3; workers_dnvp -= 8; workers_dvp += 1; old_middle_nsdap += 3
-face-image: img/portraits/Ludwig_Kaas.jpg
+face-image: img/kvp.jpg
 
 Despite Westarp’s best attempts to preserve party unity, three rogue delegates from the <span style="color: #6D5298;">Christian Social</span> wing have reneged on an agreement made with Hugenburg and have publicly castigated the <span style="color: #3E88B3;">**DNVP**</span>’s leadership for ‘its inability to tolerate differences of political opinion’ during the vote on the Freedom Law in the Reichstag. Furious at such a betrayal, these three delegates and Treviranus were immediately expelled from the party by the Executive Committee. 
 
