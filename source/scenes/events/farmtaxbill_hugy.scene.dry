@@ -6,7 +6,7 @@ tags: event
 view-if: year == 1928 and month == 4 
 max-visits: 1
 on-arrival: {!  
-Q.farm_bill_yes = Q.ddp_seats + Q.z_seats + Q.dvp_seats + Q.cnblp_seats + 31 + Q.nsdap_seats;
+Q.farm_bill_yes = Q.ddp_seats + Q.z_seats + Q.dvp_seats + Q.cnblp_seats + 31 + Q.nsdap_seats + Q.bvp_seats;
 
 if (Q.csvd_formed) {
     Q.farm_bill_yes += Q.csvd_seats;
@@ -16,7 +16,8 @@ if (Q.kvp_formed) {
     Q.farm_bill_yes += Q.kvp_seats;
 }
 
-Q.farm_bill_no = Q.kpd_seats + (Q.spd_seats - 24) + Q.wp_seats + (Q.dnvp_seats - 31);
+Q.farm_bill_no = Q.kpd_seats + (Q.spd_seats - 24) + Q.wp_seats + (Q.dnvp_seats - 31) + (Q.other_seats - 4)
+Q.farm_bill_abstain = 24 + 4
 !}
 
 = The Reichstag reconves                                                         
@@ -190,6 +191,7 @@ if (window && d3) {
     parliament.exit.toCenter(false).bigToSmall(true);
     d3.select("#reichstag").datum(data).call(parliament);
 }
+!}
 
 {!<svg id="reichstag" style="width: 500px; height: 250px;"> </svg>!}
 
@@ -220,7 +222,9 @@ if (window && d3) {
 
 {!<tr><td>!} <span style="color: #7A3C00;">**NSDAP**</span>: {!</td><td>!} [+ nsdap_seats +] {!</td><td>!} 0 {!</td><td>!} 0 {!</td></tr>!} 
 
-{!<tr><td>!} Results: {!</td><td>!} [+ farm_bill_yes +] {!</td><td>!} 24 {!</td><td>!} [+ farm_bill_no +] {!</td></tr>!} 
+{!<tr><td>!} <span style="color: #909090;">**Others**</span>: {!</td><td>!} 0 {!</td><td>!} 4 {!</td><td>!} [+ other_seats - 4 +] {!</td></tr>!} 
+
+{!<tr><td>!} Results: {!</td><td>!} [+ farm_bill_yes +] {!</td><td>!} 28 {!</td><td>!} [+ farm_bill_no +] {!</td></tr>!} 
 
 {!</table>!}
 
