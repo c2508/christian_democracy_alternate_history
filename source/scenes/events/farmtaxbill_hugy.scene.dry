@@ -16,8 +16,8 @@ if (Q.kvp_formed) {
     Q.farm_bill_yes += Q.kvp_seats;
 }
 
-Q.farm_bill_no = Q.kpd_seats + (Q.spd_seats - 24) + Q.wp_seats + (Q.dnvp_seats - 31) + (Q.other_seats - 4)
-Q.farm_bill_abstain = 24 + 4
+Q.farm_bill_no = Q.kpd_seats + (Q.spd_seats - 24) + Q.wp_seats + (Q.dnvp_seats - 31) + (Q.other_seats - 4);
+Q.farm_bill_abstain = 28;
 !}
 
 = The Reichstag reconves                                                         
@@ -228,7 +228,7 @@ if (window && d3) {
 
 {!</table>!}
 
-With a vote of [+ farm_bill_yes +] for, [+ farm_bill_no +] against and 24 abstentions, the Farm Bill has managed to pass into law through the Reichstag.
+With a vote of [+ farm_bill_yes +] for, [+ farm_bill_no +] against and 28 abstentions, the Farm Bill has managed to pass into law through the Reichstag.
 
 Despite initial expectations that the cabinet would fail to find sufficient support, the final tallies have given both pieces of legislation enough votes to pass into law. On the left, twenty reformists from the Social Democratic delegation have given support to Bruning, in part due to the SPD’s role in collapsing the previous government. Meanwhile, on the right, the National Socialists have surprisingly voted to support Bruning, likely to advance the farm bill, joined together by more than thirty Nationalists breaking party whip. 
 
