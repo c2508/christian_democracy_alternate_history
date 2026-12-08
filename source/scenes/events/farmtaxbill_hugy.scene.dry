@@ -1,0 +1,112 @@
+title: Bruning's bills face the Reichstag
+subtitle: A hostile Reichstag awaits the Chancellor
+frequency: 1000
+new-page: true
+tags: event
+view-if: year == 1928 and month == 4 
+max-visits: 1
+on-arrival: {!  
+Q.farm_bill_yes = Q.ddp_seats + Q.z_seats + 15 + Q.dvp_seats + Q.cnblp_seats + 31 + Q.nsdap_seats;
+
+if (Q.csvd_formed) {
+    Q.farm_bill_yes += Q.csvd_seats;
+}
+
+if (Q.kvp_formed) {
+    Q.farm_bill_yes += Q.kvp_seats;
+}
+
+Q.farm_bill_no = Q.kpd_seats + (Q.spd_seats - 24) + Q.wp_seats + (Q.dnvp_seats - 31);
+!}
+
+= The Reichstag reconves                                                         
+
+<img src="img/bruningcabinet.jpg" style="display:block; width:100%; max-width:500px; height:auto; margin:0 auto 1em auto; object-fit:cover; object-position:top;">
+
+> *"The agrarian crisis in certain hard-pressed districts has taken on the character of a national crisis. In this hour party politics must be forgotten. In complete agreement with President von <span style="color: #808080;">Hindenburg’s</span> recent plea, the government has decided that the revivification of agriculture in the Eastern districts is the cornerstone on which the salvation of national consciousness in this area must be based."*
+
+ - Chancellor Bruning, Reichstag , April 1st 1930
+  
+Cognizant of the deteriorating conditions of German agriculture, Schiele has secured his entry into Bruning’s cabinet contingent on the implementation of an ambitious program for agrarian relief. Although antithetical to Bruning’s goal of reducing government spending, it has been seen as a political necessity in order to maintain the confidence of <span style="color: #808080;">Hindenburg</span>. Combining tariff protection for cereal grains and meat products along with financial relief for East Elbian agriculture through a reduction of interest on outstanding indebtedness, the <span style="color: #385A38;">**RLB**</span> has lauded it as a positive step forward towards solving the crisis as a whole. However, whether it is able to blunt, much less stop, the radicalising impacts of bankruptcy and foreclosures is another question altogether.
+Furthermore, faced with a lower-than-expected tax revenue, Bruning has also deemed it imperative to maneuver a tax bill through the Reichstag in order to cover the projected budget deficit. Likely to involve an increase in consumption taxes, it has little chance of securing the support of the <span style="color: #c00000;">**SPD**</span>, with their predominantly working class electorate, leaving only the option of the <span style="color: #3E88B3;">**DNVP**</span> to woo. In a move calculated to undermine Hugenberg’s leadership of the party and garner <span style="color: #3E88B3;">Nationalist</span> support for his unpopular tax increases, he has linked the passage of Schiele’s farm bill and his tax bill together, putting Hugenberg’s strategy of unconditional opposition to the test. Already, there have been calls from the <span style="color: #385A38;">**RLB**</span> calling for a positive vote, but will Hugenberg really subordinate the party to those “narrow parochial interests” that he has denounced so often? Regardless of how the <span style="color: #3E88B3;">**DNVP**</span> votes, his control of the party will be tested in the upcoming Reichstag session.
+
+{!<table>!} 
+{!<tr><td>!}Party{!</td><td>!}Projected Stance on the bill {!</td></tr>!}
+
+{!<tr><td>!} <span style="color: #700000;">**KPD**</span>: {!</td><td>!} <span style="color: #DC143C;">Against</span> {!</td></tr>!}
+
+{!<tr><td>!} <span style="color: #c00000;">**SPD**</span>: {!</td><td>!} <span style="color: #DC143C;">Against</span> {!</td></tr>!}
+
+{!<tr><td>!} <span style="color: #D3C24D;">**[+ ddp_name +]**</span>: {!</td><td>!} <span style="color: #2E8B57;">For</span> {!</td></tr>!} 
+
+{!<tr><td>!} <span style="color: #000000;">**Z**</span> : {!</td><td>!} <span style="color: #2E8B57;">For</span> {!</td></tr>!}
+
+{!<tr><td>!} <span style="color: #69A2BE;">**BVP**</span>: {!</td><td>!} <span style="color: #2E8B57;">For</span> {!</td></tr>!}
+
+{!<tr><td>!} <span style="color: #C0A054;">**DVP**</span>: {!</td><td>!} <span style="color: #2E8B57;">For</span>  {!</td></tr>!} 
+ 
+{!<tr><td>!} <span style="color: #B8996F;">**WP**</span>: {!</td><td>!} <span style="color: #cE6A817;">Unknown</span> {!</td></tr>!} 
+
+{!<tr><td>!} <span style="color: #006400;">**CNBLP**</span>: {!</td><td>!} <span style="color: #2E8B57;">For</span> {!</td></tr>!} 
+
+[? if csvd_formed : {!<tr><td>!} <span style="color: #8ED8E4;">**CSVD**</span>: {!</td><td>!} <span style="color: #2E8B57;">For</span> {!</td></tr>!} ?]
+
+[? if kvp_formed : {!<tr><td>!} <span style="color: #455B95;">**KVP**</span>: {!</td><td>!} <span style="color: #2E8B57;">For</span> {!</td></tr>!} ?]
+
+{!<tr><td>!} <span style="color: #3E88B3;">**DNVP**</span>: {!</td><td>!} <span style="color: #cE6A817;">Unknown</span> {!</td></tr>!} 
+
+{!<tr><td>!} <span style="color: #7A3C00;">**NSDAP**</span>: {!</td><td>!} <span style="color: #DC143C;">Against</span> {!</td></tr>!} 
+
+{!</table>!}
+
+
+- @hugy
+
+@hugy
+
+Between electoral losses and the betrayal of his own principles, Hugenberg has reiterated his staunch opposition to the Weimar system, ordering the Reichstag delegation of the party to vote against the tax bill against the storm of protests from the delegates of the <span style="color: #385A38;">agrarian</span> wing. Although this would constitute a defeat for Schiele’s farm program as well, Hugenberg has remained unconcerned about the prospect of a secession within the <span style="color: #3E88B3;">**DNVP’s**</span> <span style="color: #385A38;">agrarian</span> wing, with some of his allies even encouraging such a possibility. However, such a move threatens to undermine Westarp’s efforts at conciliation.
+
+- @vote: The Reichstag votes...
+
+@vote
+
+{!<svg id="reichstag" style="width: 500px; height: 250px;"> </svg>!}
+
+{!<table>!} 
+{!<tr><td>!}Party{!</td><td>!}For{!</td><td>!}Abstain{!</td><td>!}Against{!</td></tr>!}
+
+{!<tr><td>!} <span style="color: #700000;">**KPD**</span>: {!</td><td>!} 0 {!</td><td>!} 0 {!</td><td>!} [+ kpd_seats +] {!</td></tr>!}
+
+{!<tr><td>!} <span style="color: #c00000;">**SPD**</span>: {!</td><td>!} 0 {!</td><td>!} 24 {!</td><td>!} [+ spd_seats - 24 +] {!</td></tr>!}
+
+{!<tr><td>!} <span style="color: #D3C24D;">**[+ ddp_name +]**</span>: {!</td><td>!} [+ ddp_seats +] {!</td><td>!} 0 {!</td><td>!} 0 {!</td></tr>!} 
+
+{!<tr><td>!} <span style="color: #000000;">**Z**</span> : {!</td><td>!} [+ z_seats +] {!</td><td>!} 0 {!</td><td>!} 0 {!</td></tr>!}
+
+{!<tr><td>!} <span style="color: #69A2BE;">**BVP**</span>: {!</td><td>!} 15 {!</td><td>!} 0 {!</td><td>!} 0 {!</td></tr>!}
+
+{!<tr><td>!} <span style="color: #C0A054;">**DVP**</span>: {!</td><td>!} [+ dvp_seats +] {!</td><td>!} 0 {!</td><td>!} 0 {!</td></tr>!} 
+ 
+{!<tr><td>!} <span style="color: #B8996F;">**WP**</span>: {!</td><td>!} 0 {!</td><td>!} 0 {!</td><td>!} [+ wp_seats +] {!</td></tr>!} 
+
+{!<tr><td>!} <span style="color: #006400;">**CNBLP**</span>: {!</td><td>!} [+ cnblp_seats +] {!</td><td>!} 0 {!</td><td>!} 0 {!</td></tr>!} 
+
+[? if csvd_formed : {!<tr><td>!} <span style="color: #8ED8E4;">**CSVD**</span>: {!</td><td>!} [+ csvd_seats +] {!</td><td>!} 0 {!</td><td>!} 0 {!</td></tr>!} 
+
+[? if kvp_formed : {!<tr><td>!} <span style="color: #455B95;">**KVP**</span>: {!</td><td>!} [+ kvp_seats +] {!</td><td>!} 0 {!</td><td>!} 0 {!</td></tr>!} 
+
+{!<tr><td>!} <span style="color: #3E88B3;">**DNVP**</span>: {!</td><td>!} 31 {!</td><td>!} 0 {!</td><td>!} [+ dnvp_seats - 31 +] {!</td></tr>!} 
+
+{!<tr><td>!} <span style="color: #7A3C00;">**NSDAP**</span>: {!</td><td>!} [+ nsdap_seats +] {!</td><td>!} 0 {!</td><td>!} 0 {!</td></tr>!} 
+
+{!<tr><td>!} Results: {!</td><td>!} [+ farm_bill_yes +] {!</td><td>!} 24 {!</td><td>!} [+ farm_bill_no +] {!</td></tr>!} 
+
+{!</table>!}
+
+With a vote of [+ farm_bill_yes +] for, [+ farm_bill_no +] against and 24 abstentions, the Farm Bill has managed to pass into law through the Reichstag.
+
+Despite initial expectations that the cabinet would fail to find sufficient support, the final tallies have given both pieces of legislation enough votes to pass into law. On the left, twenty reformists from the Social Democratic delegation have given support to Bruning, in part due to the SPD’s role in collapsing the previous government. Meanwhile, on the right, the National Socialists have surprisingly voted to support Bruning, likely to advance the farm bill, joined together by more than thirty Nationalists breaking party whip. 
+
+Ever since Hugenberg’s triumph, Westarp has continued in his capacity as an intra-party mediator, working behind the scenes to prevent the remnants of the <span style="color: #3E88B3;">**DNVP’s**</span> moderates from jumping ship.  With Hugenberg’s intractable opposition to cooperation with Bruning, he has threatened to jeopardise the unity of the party’s Reichstag delegation, much of which comprises delegates aligned with the <span style="color: #385A38;">**National Rural League**</span>. Backed by the <span style="color: #385A38;">**RLB**</span>, Westarp has contravened Hugenberg’s orders to preserve the integrity of a battered <span style="color: #3E88B3;">**DNVP**</span>, leading a contingent of delegates to support Bruning’s tax bill to ensure its passage.  
+
+However, this ordeal has only postponed the inevitable, as Hugenberg has publicly censured Westarp for his prominent role in this debacle, while the <span style="color: #385A38;">agrarian</span> delegates have begun petitioning Schiele to break with the <span style="color: #3E88B3;">**DNVP**</span>. Increasingly divided against itself, the <span style="color: #3E88B3;">**DNVP’s**</span> disintegration is just a matter of time, requiring only a push to bring it crashing down.
