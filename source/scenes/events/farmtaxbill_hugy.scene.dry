@@ -6,7 +6,7 @@ tags: event
 view-if: year == 1928 and month == 4 
 max-visits: 1
 on-arrival: {!  
-Q.farm_bill_yes = Q.ddp_seats + Q.z_seats + 15 + Q.dvp_seats + Q.cnblp_seats + 31 + Q.nsdap_seats;
+Q.farm_bill_yes = Q.ddp_seats + Q.z_seats + Q.dvp_seats + Q.cnblp_seats + 31 + Q.nsdap_seats;
 
 if (Q.csvd_formed) {
     Q.farm_bill_yes += Q.csvd_seats;
@@ -73,6 +73,123 @@ Between electoral losses and the betrayal of his own principles, Hugenberg has r
 - @vote: The Reichstag votes...
 
 @vote
+on-display: {!
+data = [
+    {
+        "id": "kpd",
+        "legend": "KPD",
+        "name": "KPD",
+        "seats": Q.kpd_seats,
+    }
+];
+if (Q.sapd_formed && Q.sapd_r) {
+    data.push({
+            "id": "sapd",
+            "legend": "SAPD",
+            "name": "SAPD",
+            "seats": Q.sapd_seats,
+            });
+}
+data = data.concat([
+    {
+        "id": "spd",
+        "legend": "SPD",
+        "name": "SPD",
+        "seats": Q.spd_seats,
+    },
+    {
+        "id": "ddp",
+        "legend": Q.ddp_name,
+        "name": Q.ddp_name,
+        "seats": Q.ddp_seats,
+    },
+    {
+        "id": "z",
+        "legend": "Center",
+        "name": "Center",
+        "seats": Q.z_seats,
+    },
+    {
+        "id": "bvp",
+        "legend": "BVP",
+        "name": "BVP",
+        "seats": Q.bvp_seats,
+    },
+    {
+        "id": "dvp",
+        "legend": "DVP",
+        "name": "DVP",
+        "seats": Q.dvp_seats,
+    },
+  {
+        "id": "wp",
+        "legend": "WP",
+        "name": "WP",
+        "seats": Q.wp_seats,
+    },
+    {
+        "id": "other",
+        "legend": "Other",
+        "name": "Other",
+        "seats": Q.other_seats,
+    },
+   {
+        "id": "cnblp",
+        "legend": "CNBLP",
+        "name": "CNBLP",
+        "seats": Q.cnblp_seats,
+    },
+]);
+
+if (Q.csvd_formed && Q.csvd_r) {
+    data.push({
+        "id": "csvd",
+        "legend": "CSVD",
+        "name": "CSVD",
+        "seats": Q.csvd_seats,
+    });
+}
+
+if (Q.kvp_formed && Q.kvp_r) {
+    data.push({
+        "id": "kvp",
+        "legend": "KVP",
+        "name": "KVP",
+        "seats": Q.kvp_seats,
+    });
+}
+
+data = data.concat([
+    {
+        "id": "dnvp",
+        "legend": "DNVP",
+        "name": "DNVP",
+        "seats": Q.dnvp_seats,
+    },
+    {
+        "id": "nsdap",
+        "legend": "NSDAP",
+        "name": "NSDAP",
+        "seats": Q.nsdap_seats,
+    },
+]);
+
+if (window && d3) {
+    var width = 500; 
+    var height = 500;
+    var screenWidth = document.getElementById('content').offsetWidth;
+    if (screenWidth < width - 50) {
+        width = screenWidth - 50; 
+        height = width;
+        document.getElementById("reichstag").style.height = screenWidth/2 + "px";
+    } 
+
+    var parliament = d3.parliament();
+    parliament.width(width).height(height).innerRadiusCoef(0.4);
+    parliament.enter.fromCenter(true).smallToBig(true);
+    parliament.exit.toCenter(false).bigToSmall(true);
+    d3.select("#reichstag").datum(data).call(parliament);
+}
 
 {!<svg id="reichstag" style="width: 500px; height: 250px;"> </svg>!}
 
@@ -95,9 +212,9 @@ Between electoral losses and the betrayal of his own principles, Hugenberg has r
 
 {!<tr><td>!} <span style="color: #006400;">**CNBLP**</span>: {!</td><td>!} [+ cnblp_seats +] {!</td><td>!} 0 {!</td><td>!} 0 {!</td></tr>!} 
 
-[? if csvd_formed : {!<tr><td>!} <span style="color: #8ED8E4;">**CSVD**</span>: {!</td><td>!} [+ csvd_seats +] {!</td><td>!} 0 {!</td><td>!} 0 {!</td></tr>!} 
+[? if csvd_formed : {!<tr><td>!} <span style="color: #8ED8E4;">**CSVD**</span>: {!</td><td>!} [+ csvd_seats +] {!</td><td>!} 0 {!</td><td>!} 0 {!</td></tr>!} ?]
 
-[? if kvp_formed : {!<tr><td>!} <span style="color: #455B95;">**KVP**</span>: {!</td><td>!} [+ kvp_seats +] {!</td><td>!} 0 {!</td><td>!} 0 {!</td></tr>!} 
+[? if kvp_formed : {!<tr><td>!} <span style="color: #455B95;">**KVP**</span>: {!</td><td>!} [+ kvp_seats +] {!</td><td>!} 0 {!</td><td>!} 0 {!</td></tr>!} ?]
 
 {!<tr><td>!} <span style="color: #3E88B3;">**DNVP**</span>: {!</td><td>!} 31 {!</td><td>!} 0 {!</td><td>!} [+ dnvp_seats - 31 +] {!</td></tr>!} 
 
