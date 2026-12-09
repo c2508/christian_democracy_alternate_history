@@ -3,7 +3,7 @@ subtitle: The remaining moderates depart from the <span style="color: #3E88B3;">
 frequency: 1000
 new-page: true
 tags: event
-view-if: year == 1930 and month == 7 and rubicon_crossed = 1 and agrarian_split = 0 and dnvp_leader = "Hugenberg" 
+view-if: year == 1930 and month == 7 and agrarian_split = 0 and dnvp_leader = "Hugenberg" 
 max-visits: 1
 on-arrival: rural_cnblp += 3; rural_dnvp -= 3; new_middle_kvp += 1; new_middle_dnvp -= 1; old_middle_kvp += 1; old_middle_dnvp -= 1; agrarian_split += 1; 
 
